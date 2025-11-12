@@ -66,3 +66,4 @@ Cada componente (`<post-info>` y `<comments-info>`) es un microfrontend independ
 ## Demostración
 
 El blog muestra 5 publicaciones diferentes, cada una con su propia sección de comentarios expandible.
+# TopicoWeb-BlogMicrofrontend
