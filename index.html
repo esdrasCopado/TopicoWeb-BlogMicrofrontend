@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>My Blog - Microfrontends</title>
+		<link rel="stylesheet" href="styles.css">
+		<script type="module" src="post-info.js"></script>
+		<script type="module" src="comments-info.js"></script>
+	</head>
+	<body>
+		<header class="toph">
+			<h1 style="color: #f29900; margin: 0; font-size: 1.5rem;">My Blog - Microfrontends</h1>
+		</header>
+		<main class="center">
+			<!-- Publicación 1 -->
+			<post-info postId="1"></post-info>
+			<comments-info postId="1"></comments-info>
+
+			<!-- Publicación 2 -->
+			<post-info postId="2"></post-info>
+			<comments-info postId="2"></comments-info>
+
+			<!-- Publicación 3 -->
+			<post-info postId="3"></post-info>
+			<comments-info postId="3"></comments-info>
+
+			<!-- Publicación 4 -->
+			<post-info postId="4"></post-info>
+			<comments-info postId="4"></comments-info>
+
+			<!-- Publicación 5 -->
+			<post-info postId="5"></post-info>
+			<comments-info postId="5"></comments-info>
+		</main>
+	</body>
+</html>
